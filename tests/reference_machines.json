@@ -1,0 +1,158 @@
+{
+ "models/extracting-all-2/dyck_1-4387099-(0).pt": {
+  "target": null,
+  "machine": [
+   [
+    0,
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    2,
+    [
+     2,
+     0
+    ]
+   ],
+   [
+    1,
+    [
+     2,
+     2
+    ]
+   ]
+  ]
+ },
+ "models/extracting-all-2/dyck_2-9477830-(0).pt": {
+  "target": "dyck_2",
+  "machine": [
+   [
+    0,
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    1,
+    [
+     3,
+     0
+    ]
+   ],
+   [
+    3,
+    [
+     2,
+     2
+    ]
+   ],
+   [
+    2,
+    [
+     2,
+     1
+    ]
+   ]
+  ]
+ },
+ "models/extracting-all-2/first-6706781-(0).pt": {
+  "target": "first",
+  "machine": [
+   [
+    0,
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    1,
+    [
+     1,
+     1
+    ]
+   ],
+   [
+    2,
+    [
+     2,
+     2
+    ]
+   ]
+  ]
+ },
+ "models/extracting-all-2/first-8258417-(0).pt": {
+  "target": "first",
+  "machine": [
+   [
+    0,
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    1,
+    [
+     1,
+     1
+    ]
+   ],
+   [
+    2,
+    [
+     2,
+     2
+    ]
+   ]
+  ]
+ },
+ "models/extracting-all-2/grid_1-9477830-(0).pt": {
+  "target": "grid_2",
+  "machine": [
+   [
+    0,
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    1,
+    [
+     0,
+     1
+    ]
+   ]
+  ]
+ },
+ "models/extracting-all-2/grid_2-8258417-(0).pt": {
+  "target": "grid_3",
+  "machine": [
+   [
+    0,
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    1,
+    [
+     0,
+     2
+    ]
+   ],
+   [
+    2,
+    [
+     1,
+     2
+    ]
+   ]
+  ]
+ }
+}
